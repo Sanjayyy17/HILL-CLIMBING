@@ -113,6 +113,6 @@ hill_climbing(target)
 ## OUTPUT:
 <img width="715" height="617" alt="image" src="https://github.com/user-attachments/assets/25e4a6e9-120b-455b-8d66-503bdac9a19d" />
 
-## RESULT:
+### RESULT:
 Thus the Implementation of Simple Hill Climbing Algorithm is implemented successfully
 
