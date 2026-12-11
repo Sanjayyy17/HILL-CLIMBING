@@ -111,7 +111,7 @@ target = input("Enter the target string: ")
 hill_climbing(target)
 ```
 ## OUTPUT:
-<img width="385" height="518" alt="image" src="https://github.com/user-attachments/assets/67d82775-75aa-4693-bbb6-09ab82203602" />
+<img width="715" height="617" alt="image" src="https://github.com/user-attachments/assets/25e4a6e9-120b-455b-8d66-503bdac9a19d" />
 
 ## RESULT:
 Thus the Implementation of Simple Hill Climbing Algorithm is implemented successfully
